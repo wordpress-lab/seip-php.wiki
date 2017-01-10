@@ -1,0 +1,1 @@
+A filter is a final piece of code which may perform operations on data as it is being read from or written to a stream
