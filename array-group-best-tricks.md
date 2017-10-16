@@ -1,34 +1,35 @@
-$array = array(
-    array(
+      //https://3v4l.org/4lLfi  
+      $array = array(
+      array(
         "type" => "a",
         "value" => 1
-    ),
-    array(
+       ),
+         array(
         "type" => "a",
         "value" => 2
-    ),
-    array(
-        "type" => "a",
+       ),
+          array(
+         "type" => "a",
         "value" => 3
-    ),
-    array(
+        ),
+       array(
         "type" => "b",
         "value" => 1
-    ),
-    array(
+          ),
+       array(
         "type" => "b",
         "value" => 2
-    ),array(
+        ),array(
         "type" => "b",
         "value" => 4
-    ),
-    array(
+       ),
+        array(
         "type" => "f",
         "value" => 2
-    )
-);
+       )
+     );
 
-foreach ($array as $element) 
-    $newArray[$element["type"]][] = $element["value"];
+      foreach ($array as $element) 
+     $newArray[$element["type"]][] = $element["value"];
 
-var_export($newArray);
+    var_export($newArray);
